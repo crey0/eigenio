@@ -32,6 +32,5 @@ setup(
     ],
     package_dir={'':'python'},
     packages=find_packages(where='python'),
-    install_requires = [],
-    
+    install_requires = ['numpy', 'scipy'],
 )

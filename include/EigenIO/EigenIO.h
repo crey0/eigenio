@@ -99,17 +99,17 @@ enum  ScalarType : bool {
 		      FLOATING_POINT=true
 };
 
-void set_bit(char & val, int num, bool bitval)
+inline void set_bit(char & val, int num, bool bitval)
 {
     val = (val & ~(1<<num)) | (bitval << num);
 }
 
-bool get_bit(char  val, int num)
+inline bool get_bit(char  val, int num)
 {
   return val & (1 << num);
 }
 
-void check_stream(const std::basic_ios<char> &stream)
+inline void check_stream(const std::basic_ios<char> &stream)
 {
   if(!stream)
   {
